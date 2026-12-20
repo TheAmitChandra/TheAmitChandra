@@ -35,26 +35,26 @@ offline  probably another game of chess
 [![Chess.com · Let's play](assets/buttons/chess.svg)](https://www.chess.com/member/thegeekyamit)
 
 <!-- CHESS:START -->
-<samp><strong>Rapid 1157</strong> · Personal best <strong>1336</strong></samp>
+<samp><strong>Rapid 1235</strong> · Personal best <strong>1336</strong></samp>
 
 ```text
 RAPID / LAST 100 GAMES
 
-1180 ┤
-1169 ┤                                                                                                 ╭──╮
-1158 ┤                                                                                                ╭╯  ╰
-1148 ┤                                                                                             ╭╮╭╯
-1137 ┤                                                                     ╭──╮                ╭───╯╰╯
-1126 ┤                       ╭──╮╭╮          ╭───╮  ╭╮                    ╭╯  ╰─╮╭╮╭╮╭─╮╭╮╭╮╭╮╭╯
-1115 ┤                      ╭╯  ╰╯╰╮  ╭╮╭╮  ╭╯   ╰──╯╰─╮              ╭╮╭─╯     ╰╯╰╯╰╯ ╰╯╰╯╰╯╰╯
-1104 ┤ ─╮╭──╮              ╭╯      ╰──╯╰╯╰╮╭╯          ╰╮          ╭╮╭╯╰╯
-1093 ┤  ╰╯  ╰╮      ╭╮  ╭──╯              ╰╯            ╰─╮       ╭╯╰╯
-1082 ┤       ╰╮    ╭╯╰╮╭╯                                 ╰╮  ╭───╯
-1072 ┤        ╰╮  ╭╯  ╰╯                                   ╰╮╭╯
-1061 ┤         ╰──╯                                         ╰╯
-1050 ┤
+1250 ┤                                                                                                   ╭╮
+1234 ┤                                                                                                 ╭─╯╰
+1218 ┤                                                                                         ╭╮╭╮╭╮╭─╯
+1202 ┤                                                                                    ╭╮╭──╯╰╯╰╯╰╯
+1187 ┤                                                                                  ╭─╯╰╯
+1171 ┤                                                                          ╭──╮  ╭─╯
+1155 ┤                                                                      ╭╮╭─╯  ╰──╯
+1139 ┤                                              ╭──╮                ╭───╯╰╯
+1123 ┤ ──╮╭─╮         ╭───╮╭───╮                  ╭─╯  ╰────────────────╯
+1108 ┤   ╰╯ ╰╮╭────╮╭─╯   ╰╯   ╰─╮          ╭╮╭───╯
+1092 ┤       ╰╯    ╰╯            ╰─╮    ╭╮╭─╯╰╯
+1076 ┤                             ╰─╮╭─╯╰╯
+1060 ┤                               ╰╯
 
-       06 Dec 2026 → 19 Dec 2026 · oldest to newest
+       09 Dec 2026 → 20 Dec 2026 · oldest to newest
 ```
 <!-- CHESS:END -->
 
