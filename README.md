@@ -35,26 +35,26 @@ offline  probably another game of chess
 [![Chess.com · Let's play](assets/buttons/chess.svg)](https://www.chess.com/member/thegeekyamit)
 
 <!-- CHESS:START -->
-<samp><strong>Rapid 1251</strong> · Personal best <strong>1336</strong></samp>
+<samp><strong>Rapid 1258</strong> · Personal best <strong>1336</strong></samp>
 
 ```text
 RAPID / LAST 100 GAMES
 
-1280 ┤                                                                                 ╭╮
-1262 ┤                                                                               ╭─╯╰─╮
-1243 ┤                                                                    ╭────╮╭────╯    ╰──╮╭──╮╭╮╭╮╭────
-1225 ┤                                                                  ╭─╯    ╰╯            ╰╯  ╰╯╰╯╰╯
-1207 ┤                                                          ╭───────╯
-1188 ┤                                                    ╭─────╯
-1170 ┤                                            ╭──╮  ╭─╯
-1152 ┤                                        ╭╮╭─╯  ╰──╯
-1133 ┤               ╭───╮      ╭─╮╭╮╭╮╭╮╭────╯╰╯
-1115 ┤           ╭╮╭─╯   ╰──────╯ ╰╯╰╯╰╯╰╯
-1097 ┤       ╭───╯╰╯
-1078 ┤  ╭────╯
-1060 ┤ ─╯
+1280 ┤                                                                          ╭╮
+1264 ┤                                                                        ╭─╯╰─╮                ╭──────
+1248 ┤                                                              ╭╮╭╮  ╭╮╭─╯    ╰─╮  ╭╮      ╭───╯
+1232 ┤                                                            ╭─╯╰╯╰──╯╰╯        ╰──╯╰──────╯
+1217 ┤                                                    ╭╮╭╮╭╮╭─╯
+1201 ┤                                               ╭╮╭──╯╰╯╰╯╰╯
+1185 ┤                                             ╭─╯╰╯
+1169 ┤                                     ╭──╮  ╭─╯
+1153 ┤                                 ╭╮╭─╯  ╰──╯
+1138 ┤         ╭──╮                ╭───╯╰╯
+1122 ┤       ╭─╯  ╰────────────────╯
+1106 ┤ ─╮╭───╯
+1090 ┤  ╰╯
 
-       13 Dec 2026 → 21 Dec 2026 · oldest to newest
+       15 Dec 2026 → 21 Dec 2026 · oldest to newest
 ```
 <!-- CHESS:END -->
 
