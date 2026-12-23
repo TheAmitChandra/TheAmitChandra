@@ -35,26 +35,26 @@ offline  probably another game of chess
 [![Chess.com · Let's play](assets/buttons/chess.svg)](https://www.chess.com/member/thegeekyamit)
 
 <!-- CHESS:START -->
-<samp><strong>Rapid 1267</strong> · Personal best <strong>1336</strong></samp>
+<samp><strong>Rapid 1275</strong> · Personal best <strong>1336</strong></samp>
 
 ```text
 RAPID / LAST 100 GAMES
 
-1280 ┤                                                                         ╭╮
-1264 ┤                                                                       ╭─╯╰─╮                ╭───────
-1248 ┤                                                             ╭╮╭╮  ╭╮╭─╯    ╰─╮  ╭╮      ╭───╯
-1232 ┤                                                           ╭─╯╰╯╰──╯╰╯        ╰──╯╰──────╯
-1217 ┤                                                   ╭╮╭╮╭╮╭─╯
-1201 ┤                                              ╭╮╭──╯╰╯╰╯╰╯
-1185 ┤                                            ╭─╯╰╯
-1169 ┤                                    ╭──╮  ╭─╯
-1153 ┤                                ╭╮╭─╯  ╰──╯
-1138 ┤        ╭──╮                ╭───╯╰╯
-1122 ┤      ╭─╯  ╰────────────────╯
-1106 ┤  ╭───╯
-1090 ┤ ─╯
+1280 ┤                                                         ╭╮                              ╭─╮    ╭╮╭╮╭
+1266 ┤                                                       ╭─╯╰─╮                ╭───╮╭╮╭────╯ ╰─╮╭─╯╰╯╰╯
+1252 ┤                                                      ╭╯    ╰╮            ╭╮╭╯   ╰╯╰╯        ╰╯
+1238 ┤                                            ╭────╮╭───╯      ╰─╮╭──╮╭╮╭╮╭─╯╰╯
+1223 ┤                                          ╭─╯    ╰╯            ╰╯  ╰╯╰╯╰╯
+1209 ┤                                  ╭───────╯
+1195 ┤                             ╭────╯
+1181 ┤                            ╭╯
+1167 ┤                    ╭──╮  ╭─╯
+1152 ┤                ╭╮╭─╯  ╰──╯
+1138 ┤            ╭───╯╰╯
+1124 ┤  ╭─╮╭╮╭╮╭╮╭╯
+1110 ┤ ─╯ ╰╯╰╯╰╯╰╯
 
-       15 Dec 2026 → 22 Dec 2026 · oldest to newest
+       17 Dec 2026 → 22 Dec 2026 · oldest to newest
 ```
 <!-- CHESS:END -->
 
