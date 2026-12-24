@@ -35,26 +35,26 @@ offline  probably another game of chess
 [![Chess.com · Let's play](assets/buttons/chess.svg)](https://www.chess.com/member/thegeekyamit)
 
 <!-- CHESS:START -->
-<samp><strong>Rapid 1275</strong> · Personal best <strong>1336</strong></samp>
+<samp><strong>Rapid 1259</strong> · Personal best <strong>1336</strong></samp>
 
 ```text
 RAPID / LAST 100 GAMES
 
-1280 ┤                                                       ╭╮                              ╭─╮    ╭╮╭╮╭╮╭
-1266 ┤                                                     ╭─╯╰─╮                ╭───╮╭╮╭────╯ ╰─╮╭─╯╰╯╰╯╰╯
-1252 ┤                                                    ╭╯    ╰╮            ╭╮╭╯   ╰╯╰╯        ╰╯
-1238 ┤                                          ╭────╮╭───╯      ╰─╮╭──╮╭╮╭╮╭─╯╰╯
-1223 ┤                                        ╭─╯    ╰╯            ╰╯  ╰╯╰╯╰╯
-1209 ┤                                ╭───────╯
-1195 ┤                           ╭────╯
-1181 ┤                          ╭╯
-1167 ┤                  ╭──╮  ╭─╯
-1152 ┤              ╭╮╭─╯  ╰──╯
-1138 ┤          ╭───╯╰╯
-1124 ┤ ─╮╭╮╭╮╭╮╭╯
-1110 ┤  ╰╯╰╯╰╯╰╯
+1280 ┤                                      ╭╮                              ╭─╮    ╭╮╭╮╭╮╭╮           ╭╮╭╮
+1268 ┤                                     ╭╯╰╮                  ╭╮╭╮╭╮╭╮╭╮╭╯ ╰╮  ╭╯╰╯╰╯╰╯╰╮  ╭──╮╭─╮╭╯╰╯╰╮
+1257 ┤                                   ╭─╯  ╰─╮            ╭╮╭─╯╰╯╰╯╰╯╰╯╰╯   ╰──╯        ╰──╯  ╰╯ ╰╯    ╰
+1245 ┤                          ╭╮╭╮  ╭╮╭╯      ╰╮  ╭╮      ╭╯╰╯
+1233 ┤                         ╭╯╰╯╰╮╭╯╰╯        ╰╮╭╯╰╮╭╮╭╮╭╯
+1222 ┤                       ╭─╯    ╰╯            ╰╯  ╰╯╰╯╰╯
+1210 ┤                ╭╮╭╮╭╮╭╯
+1198 ┤           ╭╮╭──╯╰╯╰╯╰╯
+1187 ┤          ╭╯╰╯
+1175 ┤  ╭╮    ╭─╯
+1163 ┤ ─╯╰╮  ╭╯
+1152 ┤    ╰──╯
+1140 ┤
 
-       18 Dec 2026 → 23 Dec 2026 · oldest to newest
+       19 Dec 2026 → 23 Dec 2026 · oldest to newest
 ```
 <!-- CHESS:END -->
 
